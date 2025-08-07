@@ -1,0 +1,10 @@
+@font-face {
+   font-family: 'BentonSans Regular';
+   font-display: swap;
+   src: url('BentonSans Regular/font.ttf');
+}
+@font-face {
+   font-family: 'BentonSans Bold';
+   font-display: swap;
+   src: url('BentonSans Bold/font.ttf');
+}
